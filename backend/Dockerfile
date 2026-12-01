@@ -3,7 +3,7 @@
 # APP_VERSION -> GET /api/health, OCI-Label. Compose: BACKEND_VERSION.
 ARG VERSION=0.0.0
 
-FROM node:22-slim
+FROM node:25-slim
 
 ARG VERSION=0.0.0
 
