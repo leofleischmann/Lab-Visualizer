@@ -3,7 +3,7 @@
 # OCI-Label. Compose: FRONTEND_VERSION.
 ARG VERSION=0.0.0
 
-FROM node:22-alpine AS build
+FROM node:25-alpine AS build
 
 WORKDIR /app
 
